@@ -1,24 +1,29 @@
 # React.js Practice
 
-React.js practice repository — a series of practice projects (practice01–practice12) and a Google login implementation.
+A series of React practice projects (Vite + React) and a Google-login
+full-stack experiment. Each folder is standalone — there is no root app.
 
-## 🛠️ Tech Stack
+## Layout
 
-- **Frontend:** React.js
-- **Language:** JavaScript
+| Folder | Contents |
+|---|---|
+| `practice01/` … `practice12/` | Numbered Vite + React practice projects (practice02 nests its app in `practiceDay2/`; some numbers in the sequence are missing) |
+| `Googlelogin/Frontend/` | Vite + React frontend for Google login |
+| `Googlelogin/Backend/` | Node/Express backend (controllers, models, routes, utils) for the login flow |
 
-## 📁 Project Structure
+## Run one
 
-```text
-Googlelogin/              # Google login practice
-practice01/ … practice12/ # Practice projects
+```bash
+cd practice01
+npm install
+npm run dev
 ```
 
-## 🚀 Getting Started
+For `Googlelogin`, start `Backend/` and `Frontend/` separately; the backend
+needs its own environment configuration (see its code for the variable
+names — never commit real values).
 
-Each folder is a standalone practice project; run `npm install && npm run dev` (or `npm start`, per the folder's `package.json`) inside a folder.
-
-## 👤 Author
+## Author
 
 **Raju Sharma** — B.Tech CSE '27, Delhi, India
 
